@@ -2,6 +2,10 @@
 
 Twelve task playbooks from [MrGPTs](https://mrgpts.com), a site of free custom GPTs, packaged as Claude skills. Each playbook is the same written method the matching MrGPTs assistants use: what to deliver, in what order, and which mistakes to avoid. Claude loads a skill only when your request matches its description.
 
+## Who it is for
+
+Adults (18 and over) using Claude for their own work or study: writers, marketers, developers, job seekers, researchers, university students and professionals. The plugin is not directed at children, does not ask for anyone's age or personal details, and collects no data from anyone.
+
 ## Skills
 
 | Skill | Use it to |
@@ -9,7 +13,7 @@ Twelve task playbooks from [MrGPTs](https://mrgpts.com), a site of free custom G
 | `seo-article-writer` | Turn a keyword into a full SEO article with title, meta description, slug, FAQ and schema |
 | `resume-and-career-coach` | Rewrite resume bullets, write cover letters, prepare interview answers |
 | `code-helper` | Write, debug, review and explain code |
-| `math-stem-tutor` | Solve maths and science problems step by step with a check |
+| `math-stem-tutor` | Work through maths and science problems step by step with a check, for university, professional exams and work |
 | `natural-translator` | Translate naturally, keeping tone and formatting |
 | `copywriter` | Write ads, landing pages, product copy and cold emails |
 | `rewrite-and-edit` | Proofread and rewrite a draft without changing the meaning |

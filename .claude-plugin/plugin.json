@@ -1,8 +1,8 @@
 {
   "name": "mrgpts-playbooks",
   "displayName": "MrGPTs Playbooks",
-  "version": "1.0.0",
-  "description": "Twelve task playbooks from MrGPTs custom GPTs (SEO articles, resumes, coding, maths, translation, copywriting, editing, research, image prompts, security learning and planning) as Claude skills.",
+  "version": "1.1.0",
+  "description": "Twelve task playbooks for adult professionals and learners, from MrGPTs custom GPTs (SEO articles, resumes, coding, maths and science, translation, copywriting, editing, research, image prompts, security learning and planning), as Claude skills. For users 18 and over. Instruction files only: nothing is collected or sent.",
   "author": {
     "name": "Muhammad Talha",
     "url": "https://mrgpts.com/about"
@@ -20,6 +20,5 @@
     "writing"
   ],
   "privacyPolicyUrl": "https://mrgpts.com/privacy",
-  "supportUrl": "https://mrgpts.com/about",
   "icon": "./.claude-plugin/icon.png"
 }

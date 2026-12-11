@@ -1,7 +1,14 @@
 {
   "name": "mrgpts-playbooks",
-  "owner": { "name": "Muhammad Talha", "url": "https://mrgpts.com/about" },
+  "owner": {
+    "name": "Muhammad Talha",
+    "url": "https://mrgpts.com/about"
+  },
   "plugins": [
-    { "name": "mrgpts-playbooks", "source": "./", "description": "Twelve task playbooks from MrGPTs as Claude skills." }
+    {
+      "name": "mrgpts-playbooks",
+      "source": "./",
+      "description": "Twelve task playbooks from MrGPTs for adult professionals and learners, as Claude skills."
+    }
   ]
 }
